@@ -52,7 +52,7 @@ $ sudo dingo # 错误，切勿添加 sudo 执行 dingo
 [client-configure]: https://github.com/dingodb/dingocli/wiki/errno#子类
 [hosts-logic]:  https://github.com/dingodb/dingocli/wiki/errno#子类
 [service-logic]: https://github.com/dingodb/dingocli/wiki/errno#子类
-[ding of s-client-logic]: https://github.com/dingodb/dingocli/wiki/errno#子类
+[dingofs-client-logic]: https://github.com/dingodb/dingocli/wiki/errno#子类
 [curvebs-client-logic]: https://github.com/dingodb/dingocli/wiki/errno#子类
 [polarfs-logic]: https://github.com/dingodb/dingocli/wiki/errno#子类
 [playground-logic]: https://github.com/dingodb/dingocli/wiki/errno#子类

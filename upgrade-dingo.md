@@ -49,7 +49,7 @@ DingoCli 默认升级集群中的所有服务，如需升级指定服务，可�
 #### 示例 1：升级 id 为 `c9570c0d0252` 的服务
 
 ```shell
-$ ding o upgrade --id c9570c0d0252
+$ dingo upgrade --id c9570c0d0252
 ```
 
 #### 示例 2：升级 `10.0.1.1` 这台主机上的所有 `MDS` 服务

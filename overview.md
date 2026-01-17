@@ -30,12 +30,6 @@ DingoCli 主要用于快速部署和运维[DingoFS](https://github.com/dingodb/d
 
   我们为部署过程中出现的每一个错误分配了一个唯一的错误码，并针对每一个错误码给出了详细的解释，以及相关的解决方法。用户可通过[错误码列表][errno]页面在线查询相关错误码。
 
-
-整体设计
-===
-
-<image src="image/dingo-deploy.png" style="zoom: 60%; display: block; margin: 0 auto;">
-
 安装目录
 ---
 
@@ -44,7 +38,7 @@ DingoCli 主要用于快速部署和运维[DingoFS](https://github.com/dingodb/d
 | 文件             | 说明                                                                                                        |
 | :---             | :---                                                                                                        |
 | bin/dingo     | 二进制文件                                                                                                  |
-| dingo.cfg     | DingoCli 配置文件，可配置日志等级、SSH 连接超时时间、sudo 权限等                                            |
+| dingocli.cfg     | DingoCli 配置文件，可配置日志等级、SSH 连接超时时间、sudo 权限等                                            |
 | CHANGELOG        | 当前版本的更新日志                                                                                          |
 | data/dingocli.db | [SQLite][sqlite] 数据库文件，所有持久化数据都保存在该文件中，包括集群名、集群拓扑、每个服务对应的容器 ID 等 |
 | logs             | 日志目录，每执行一次命令都将会产生一个日志文件，并保存在该目录下                                            |

@@ -35,6 +35,10 @@ $ sudo docker run --rm hello-world
 安装 DingoCli
 ===
 
+```shell
+curl -sSL https://raw.githubusercontent.com/dingodb/dingocli/main/scripts/install_dingo.sh | bash
+```
+
 默认安装路径为当前用户主目录下的 `.dingo` 目录，即 `~/.dingo`。
 
 > :bulb: **提醒：**
@@ -49,7 +53,7 @@ $ sudo docker run --rm hello-world
 DingoCli 配置文件
 ===
 
-DingoCli 配置文件为安装目录下的 `dingo.cfg` 文件，即 `~/.dingo/dingo.cfg`。DingoCli 配置文件中的配置项作用于 DingoCli 所有命令的执行。
+DingoCli 配置文件为安装目录下的 `dingocli.cfg` 文件，即 `~/.dingo/dingocli.cfg`。DingoCli 配置文件中的配置项作用于 DingoCli 所有命令的执行。
 
 ### 示例
 
